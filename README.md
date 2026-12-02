@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0033-search-in-rotated-sorted-array) |
+| [0049-group-anagrams](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0075-sort-colors) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0169-majority-element) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0012-integer-to-roman) |
+| [0049-group-anagrams](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0202-happy-number) |
@@ -204,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0344-reverse-string) |
