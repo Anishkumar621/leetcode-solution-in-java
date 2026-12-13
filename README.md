@@ -125,12 +125,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0876-middle-of-the-linked-list) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0709-to-lower-case) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
