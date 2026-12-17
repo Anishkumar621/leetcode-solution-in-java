@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0387-first-unique-character-in-a-string) |
+| [0424-longest-repeating-character-replacement](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0424-longest-repeating-character-replacement) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 ## Bit Manipulation
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0219-contains-duplicate-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0424-longest-repeating-character-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0412-fizz-buzz) |
+| [0424-longest-repeating-character-replacement](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0424-longest-repeating-character-replacement) |
 | [0680-valid-palindrome-ii](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0709-to-lower-case) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
