@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0496-next-greater-element-i) |
+| [0523-continuous-subarray-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0724-find-pivot-index) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0509-fibonacci-number) |
+| [0523-continuous-subarray-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0523-continuous-subarray-sum) |
 | [0836-rectangle-overlap](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0836-rectangle-overlap) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0496-next-greater-element-i) |
+| [0523-continuous-subarray-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0523-continuous-subarray-sum) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 ## Bit Manipulation
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0238-product-of-array-except-self) |
+| [0523-continuous-subarray-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0724-find-pivot-index) |
 ## Geometry
 |  |
@@ -344,4 +348,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0074-search-a-2d-matrix) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
