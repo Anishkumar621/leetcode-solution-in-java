@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1051-height-checker) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0412-fizz-buzz) |
+| [0735-asteroid-collision](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0735-asteroid-collision) |
 | [1688-count-of-matches-in-tournament](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1688-count-of-matches-in-tournament) |
 ## Number Theory
 |  |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0496-next-greater-element-i) |
+| [0735-asteroid-collision](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
