@@ -4,14 +4,14 @@ class Solution {
         while(n!=1 && !set.contains(n))
         {
         set.add(n);
-        int sum =0;
+        int sum=0;
        while(n>0)
        {
          int di= n % 10;
          sum += di*di;
          n /=10;  
        } 
-       n= sum;
+       n=sum;
     }
     return n==1;
     }
