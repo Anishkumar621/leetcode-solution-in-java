@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0202-happy-number) |
@@ -360,4 +362,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0523-continuous-subarray-sum) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Anishkumar621/new-Repository-leetcode-solution-in-java/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
